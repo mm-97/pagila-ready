@@ -16,7 +16,8 @@ Run the container with Docker:
 docker run -p 5432:5432 \
   -e POSTGRES_USER=postgres \
   -e POSTGRES_PASSWORD=postgres \
-  ghcr.io/mm-97/pagila-ready:latest```
+  ghcr.io/mm-97/pagila-ready:latest
+```
 
 # Credits
 Based on the Pagila dataset by [devrimgunduz](https://github.com/devrimgunduz/pagila)
